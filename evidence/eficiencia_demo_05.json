@@ -1,0 +1,109 @@
+{
+  "id": "d4378196-b88f-44d7-bedd-0b26587b28c4",
+  "archivo": "datos_demo.csv",
+  "mode": "demo",
+  "status": "revision",
+  "events": [
+    {
+      "hora": "2026-12-02T03:17:35.999160+00:00",
+      "agente": "Inspector",
+      "evento": "inicio",
+      "resumen": "Validación de esquema, duplicados, faltantes y tipos."
+    },
+    {
+      "hora": "2026-12-02T03:17:36.002916+00:00",
+      "agente": "Inspector",
+      "evento": "validado",
+      "resumen": "12 recibidas; 10 válidas. Exclusiones en memoria."
+    },
+    {
+      "hora": "2026-12-02T03:17:36.007048+00:00",
+      "agente": "Analista",
+      "evento": "inicio",
+      "resumen": "Recibe diagnóstico; calcula sobre la vista válida."
+    },
+    {
+      "hora": "2026-12-02T03:17:36.008386+00:00",
+      "agente": "Analista",
+      "evento": "completado",
+      "resumen": "Media 49.7 s; 10 filas."
+    },
+    {
+      "hora": "2026-12-02T03:17:36.010356+00:00",
+      "agente": "Asesor",
+      "evento": "completado",
+      "resumen": "Recibe diagnóstico y métricas; selecciona una recomendación bajo reglas locales (sin LLM)."
+    },
+    {
+      "hora": "2026-12-02T03:17:36.012821+00:00",
+      "agente": "Guardrail",
+      "evento": "validado",
+      "resumen": "Salida limitada a acciones de revisión. No se modifica la fuente."
+    }
+  ],
+  "result": {
+    "quality": {
+      "filas_originales": 12,
+      "duplicados_exactos": 1,
+      "filas_incompletas": 1,
+      "filas_invalidas": 0,
+      "filas_validas": 10
+    },
+    "analysis": {
+      "filas_analizadas": 10,
+      "tiempo_promedio": 49.7,
+      "cambio_tiempo_pct": 40.48,
+      "registros_promedio": 108.2,
+      "errores_promedio": 0.9,
+      "serie": [
+        {
+          "fecha": "2026-09-01",
+          "tiempo_segundos": 42.0
+        },
+        {
+          "fecha": "2026-09-02",
+          "tiempo_segundos": 45.0
+        },
+        {
+          "fecha": "2026-09-03",
+          "tiempo_segundos": 44.0
+        },
+        {
+          "fecha": "2026-09-04",
+          "tiempo_segundos": 48.0
+        },
+        {
+          "fecha": "2026-09-05",
+          "tiempo_segundos": 46.0
+        },
+        {
+          "fecha": "2026-09-06",
+          "tiempo_segundos": 52.0
+        },
+        {
+          "fecha": "2026-09-07",
+          "tiempo_segundos": 50.0
+        },
+        {
+          "fecha": "2026-09-08",
+          "tiempo_segundos": 55.0
+        },
+        {
+          "fecha": "2026-09-09",
+          "tiempo_segundos": 56.0
+        },
+        {
+          "fecha": "2026-09-10",
+          "tiempo_segundos": 59.0
+        }
+      ]
+    },
+    "recommendation": "Investigar el incremento del tiempo: comparar carga de trabajo y recursos por periodo antes de optimizar consultas o infraestructura.",
+    "action": "investigar",
+    "veto": false,
+    "sha256": "f480bcc2792359121ef6c41b3ab52a6fb8c5a68e9fc74fd1a517b90139aa3c79",
+    "limite": "Estadística descriptiva; no implica causalidad. Requiere revisión humana."
+  },
+  "review": null,
+  "elapsed_seconds": 0.016
+}

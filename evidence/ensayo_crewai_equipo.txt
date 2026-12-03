@@ -1,0 +1,207 @@
+/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/pydantic/main.py:250: UserWarning: A function callback cannot be saved in a checkpoint; it is dropped and will not run after a restore. Use a module-level named function instead.
+  validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+Inspector | inicio | Validación de esquema, duplicados, faltantes y tipos.
+Inspector | validado | 12 recibidas; 10 válidas. Exclusiones en memoria.
+CrewAI | inicio | Process.sequential: Inspector → Analista → Asesor; delegación deshabilitada.
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'flow_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'agent_execution_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'task_started' (expected 'llm_call_started')
+ERROR:crewai.flow.runtime:Error executing listener call_llm_native_tools: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'flow_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'agent_execution_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'task_started' (expected 'llm_call_started')
+ERROR:crewai.flow.runtime:Error executing listener call_llm_native_tools: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'flow_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'agent_execution_started' (expected 'llm_call_started')
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+ERROR:root:OpenAI API call failed: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' 
+closed 'task_started' (expected 'llm_call_started')
+ERROR:crewai.flow.runtime:Error executing listener call_llm_native_tools: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/datasense/cli.py", line 10, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/datasense/cli.py", line 8, in main
+    result=run(Path(a.csv).read_bytes(),a.mode,lambda *x: print(' | '.join(x)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/datasense/core.py", line 101, in run
+    analysis, action = execute_crew(quality, rows, emit)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/datasense/crew.py", line 100, in execute_crew
+    result = Crew(agents=[inspector,analyst,advisor],tasks=[q,a,d],process=Process.sequential,verbose=False).kickoff()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/crew.py", line 1071, in kickoff
+    result = self._run_sequential_process()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/crew.py", line 1539, in _run_sequential_process
+    return self._execute_tasks(self.tasks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/crew.py", line 1647, in _execute_tasks
+    task_output = task.execute_sync(
+                  ^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/task.py", line 664, in execute_sync
+    return self._execute_core(agent, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/task.py", line 1022, in _execute_core
+    raise e
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/task.py", line 919, in _execute_core
+    result = agent.execute_task(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1033, in execute_task
+    return self._execute_task(task, context, tools, spreadsheets)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1092, in _execute_task
+    return self._handle_execution_error(e, task, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 961, in _handle_execution_error
+    return self.execute_task(task, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1033, in execute_task
+    return self._execute_task(task, context, tools, spreadsheets)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1092, in _execute_task
+    return self._handle_execution_error(e, task, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 961, in _handle_execution_error
+    return self.execute_task(task, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1033, in execute_task
+    return self._execute_task(task, context, tools, spreadsheets)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1092, in _execute_task
+    return self._handle_execution_error(e, task, context, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 960, in _handle_execution_error
+    self._check_execution_error(e, task)
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 940, in _check_execution_error
+    raise e
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1078, in _execute_task
+    result = self._execute_without_timeout(task_prompt, task)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agent/core.py", line 1155, in _execute_without_timeout
+    invoke_result = self.agent_executor.invoke(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agents/agent_executor.py", line 3198, in invoke
+    self.kickoff()
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 2201, in kickoff
+    return asyncio.run(_run_flow())
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 2187, in _run_flow
+    return await self.kickoff_async(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 2473, in kickoff_async
+    await asyncio.gather(*tasks)
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 2910, in _execute_start_method
+    await self._execute_listeners(start_method_name, result, finished_event_id)
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3248, in _execute_listeners
+    ) = await self._execute_single_listener(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3465, in _execute_single_listener
+    await self._execute_listeners(
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3248, in _execute_listeners
+    ) = await self._execute_single_listener(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3461, in _execute_single_listener
+    listener_result, finished_event_id = await self._execute_method(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3132, in _execute_method
+    raise e
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/runtime/__init__.py", line 3029, in _execute_method
+    result = await asyncio.to_thread(ctx.run, method, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/flow/flow_wrappers.py", line 101, in __call__
+    return self._meth(self._instance, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/agents/agent_executor.py", line 1756, in call_llm_native_tools
+    answer = get_llm_response(
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/utilities/agent_utils.py", line 764, in get_llm_response
+    answer = _call_llm_retrying_empty(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/utilities/agent_utils.py", line 547, in _call_llm_retrying_empty
+    if answer := call():
+                 ^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/utilities/agent_utils.py", line 766, in <lambda>
+    lambda: llm.call(
+            ^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/base_llm.py", line 263, in wrapped_call
+    return run_with_rate_limit_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/retry.py", line 153, in run_with_rate_limit_retry
+    raise error
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/retry.py", line 134, in attempt
+    return True, operation(), None
+                 ^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/base_llm.py", line 264, in <lambda>
+    lambda: method(instance, *args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/providers/openai/completion.py", line 685, in call
+    return self._call_completions(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/providers/openai/completion.py", line 742, in _call_completions
+    return dispatch(completion_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/providers/openai/completion.py", line 733, in dispatch
+    return self._handle_completion(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/providers/openai/completion.py", line 2537, in _handle_completion
+    raise e from e
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/crewai/llms/providers/openai/completion.py", line 2406, in _handle_completion
+    self._get_sync_client().chat.completions.with_raw_response.create(
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/openai/_legacy_response.py", line 369, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py", line 1296, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1375, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nellyvictoriatovarvillegas/Downloads/DataSense_Equipo1 4/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1148, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}

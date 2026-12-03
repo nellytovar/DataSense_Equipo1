@@ -1,0 +1,133 @@
+{
+  "id": "10596d06-0951-4c0a-a9f5-946bda1de5c8",
+  "archivo": "datos_demo.csv",
+  "mode": "crewai",
+  "status": "revision",
+  "events": [
+    {
+      "hora": "2026-12-02T03:25:12.153721+00:00",
+      "agente": "Inspector",
+      "evento": "inicio",
+      "resumen": "Validación de esquema, duplicados, faltantes y tipos."
+    },
+    {
+      "hora": "2026-12-02T03:25:12.155422+00:00",
+      "agente": "Inspector",
+      "evento": "validado",
+      "resumen": "12 recibidas; 10 válidas. Exclusiones en memoria."
+    },
+    {
+      "hora": "2026-12-02T03:25:12.200408+00:00",
+      "agente": "CrewAI",
+      "evento": "inicio",
+      "resumen": "Process.sequential: Inspector → Analista → Asesor; delegación deshabilitada."
+    },
+    {
+      "hora": "2026-12-02T03:25:13.303333+00:00",
+      "agente": "Inspector",
+      "evento": "tool",
+      "resumen": "Auditor de calidad consultado por CrewAI."
+    },
+    {
+      "hora": "2026-12-02T03:25:16.503536+00:00",
+      "agente": "Inspector",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-02T03:25:18.504715+00:00",
+      "agente": "Analista",
+      "evento": "tool",
+      "resumen": "Herramienta estadística consultada por CrewAI."
+    },
+    {
+      "hora": "2026-12-02T03:25:18.504599+00:00",
+      "agente": "Analista",
+      "evento": "tool",
+      "resumen": "Herramienta estadística consultada por CrewAI."
+    },
+    {
+      "hora": "2026-12-02T03:25:22.665791+00:00",
+      "agente": "Analista",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-02T03:25:23.233403+00:00",
+      "agente": "Asesor",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-02T03:25:23.236829+00:00",
+      "agente": "Guardrail",
+      "evento": "validado",
+      "resumen": "Salida limitada a acciones de revisión. No se modifica la fuente."
+    }
+  ],
+  "result": {
+    "quality": {
+      "filas_originales": 12,
+      "duplicados_exactos": 1,
+      "filas_incompletas": 1,
+      "filas_invalidas": 0,
+      "filas_validas": 10
+    },
+    "analysis": {
+      "filas_analizadas": 10,
+      "tiempo_promedio": 49.7,
+      "cambio_tiempo_pct": 40.48,
+      "registros_promedio": 108.2,
+      "errores_promedio": 0.9,
+      "serie": [
+        {
+          "fecha": "2026-09-01",
+          "tiempo_segundos": 42.0
+        },
+        {
+          "fecha": "2026-09-02",
+          "tiempo_segundos": 45.0
+        },
+        {
+          "fecha": "2026-09-03",
+          "tiempo_segundos": 44.0
+        },
+        {
+          "fecha": "2026-09-04",
+          "tiempo_segundos": 48.0
+        },
+        {
+          "fecha": "2026-09-05",
+          "tiempo_segundos": 46.0
+        },
+        {
+          "fecha": "2026-09-06",
+          "tiempo_segundos": 52.0
+        },
+        {
+          "fecha": "2026-09-07",
+          "tiempo_segundos": 50.0
+        },
+        {
+          "fecha": "2026-09-08",
+          "tiempo_segundos": 55.0
+        },
+        {
+          "fecha": "2026-09-09",
+          "tiempo_segundos": 56.0
+        },
+        {
+          "fecha": "2026-09-10",
+          "tiempo_segundos": 59.0
+        }
+      ]
+    },
+    "recommendation": "Investigar el incremento del tiempo: comparar carga de trabajo y recursos por periodo antes de optimizar consultas o infraestructura.",
+    "action": "investigar",
+    "veto": false,
+    "sha256": "f480bcc2792359121ef6c41b3ab52a6fb8c5a68e9fc74fd1a517b90139aa3c79",
+    "limite": "Estadística descriptiva; no implica causalidad. Requiere revisión humana."
+  },
+  "review": null,
+  "elapsed_seconds": 11.084
+}

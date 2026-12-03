@@ -1,0 +1,143 @@
+{
+  "id": "127a9766-c852-4794-a56a-74c685f931eb",
+  "archivo": "datos_demo.csv",
+  "mode": "crewai",
+  "status": "revisado",
+  "events": [
+    {
+      "hora": "2026-11-28T19:08:37.425224+00:00",
+      "agente": "Inspector",
+      "evento": "inicio",
+      "resumen": "Validación de esquema, duplicados, faltantes y tipos."
+    },
+    {
+      "hora": "2026-11-28T19:08:37.427735+00:00",
+      "agente": "Inspector",
+      "evento": "validado",
+      "resumen": "12 recibidas; 10 válidas. Exclusiones en memoria."
+    },
+    {
+      "hora": "2026-11-28T19:08:37.480280+00:00",
+      "agente": "CrewAI",
+      "evento": "inicio",
+      "resumen": "Process.sequential: Inspector → Analista → Asesor; delegación deshabilitada."
+    },
+    {
+      "hora": "2026-11-28T19:08:38.575382+00:00",
+      "agente": "Inspector",
+      "evento": "tool",
+      "resumen": "Auditor de calidad consultado por CrewAI."
+    },
+    {
+      "hora": "2026-11-28T19:08:41.876767+00:00",
+      "agente": "Inspector",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-11-28T19:08:43.891831+00:00",
+      "agente": "Analista",
+      "evento": "tool",
+      "resumen": "Herramienta estadística consultada por CrewAI."
+    },
+    {
+      "hora": "2026-11-28T19:08:43.891948+00:00",
+      "agente": "Analista",
+      "evento": "tool",
+      "resumen": "Herramienta estadística consultada por CrewAI."
+    },
+    {
+      "hora": "2026-11-28T19:08:48.223939+00:00",
+      "agente": "Analista",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-11-28T19:08:48.812779+00:00",
+      "agente": "Asesor",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-11-28T19:08:48.816397+00:00",
+      "agente": "Guardrail",
+      "evento": "validado",
+      "resumen": "Salida limitada a acciones de revisión. No se modifica la fuente."
+    },
+    {
+      "hora": "2026-11-28T19:16:40.918488+00:00",
+      "agente": "Supervisor",
+      "evento": "aprobar",
+      "resumen": "Revisión registrada. No ejecuta cambios externos."
+    }
+  ],
+  "result": {
+    "quality": {
+      "filas_originales": 12,
+      "duplicados_exactos": 1,
+      "filas_incompletas": 1,
+      "filas_invalidas": 0,
+      "filas_validas": 10
+    },
+    "analysis": {
+      "filas_analizadas": 10,
+      "tiempo_promedio": 49.7,
+      "cambio_tiempo_pct": 40.48,
+      "registros_promedio": 108.2,
+      "errores_promedio": 0.9,
+      "serie": [
+        {
+          "fecha": "2026-09-01",
+          "tiempo_segundos": 42.0
+        },
+        {
+          "fecha": "2026-09-02",
+          "tiempo_segundos": 45.0
+        },
+        {
+          "fecha": "2026-09-03",
+          "tiempo_segundos": 44.0
+        },
+        {
+          "fecha": "2026-09-04",
+          "tiempo_segundos": 48.0
+        },
+        {
+          "fecha": "2026-09-05",
+          "tiempo_segundos": 46.0
+        },
+        {
+          "fecha": "2026-09-06",
+          "tiempo_segundos": 52.0
+        },
+        {
+          "fecha": "2026-09-07",
+          "tiempo_segundos": 50.0
+        },
+        {
+          "fecha": "2026-09-08",
+          "tiempo_segundos": 55.0
+        },
+        {
+          "fecha": "2026-09-09",
+          "tiempo_segundos": 56.0
+        },
+        {
+          "fecha": "2026-09-10",
+          "tiempo_segundos": 59.0
+        }
+      ]
+    },
+    "recommendation": "Investigar el incremento del tiempo: comparar carga de trabajo y recursos por periodo antes de optimizar consultas o infraestructura.",
+    "action": "investigar",
+    "veto": false,
+    "sha256": "f480bcc2792359121ef6c41b3ab52a6fb8c5a68e9fc74fd1a517b90139aa3c79",
+    "limite": "Estadística descriptiva; no implica causalidad. Requiere revisión humana."
+  },
+  "review": {
+    "decision": "aprobar",
+    "nota": "Se verificaron los indicadores de calidad y análisis. Se aprueba la recomendación de investigar el incremento en los tiempos de procesamiento",
+    "hora": "2026-11-28T19:16:40.918488+00:00"
+  },
+  "elapsed_seconds": 11.393
+}

@@ -1,0 +1,95 @@
+{
+  "id": "3d47942e-7aae-4d62-a78a-bd27e0707e19",
+  "archivo": "prueba_base_cero.csv",
+  "mode": "crewai",
+  "status": "revision",
+  "events": [
+    {
+      "hora": "2026-12-01T03:13:31.893343+00:00",
+      "agente": "Inspector",
+      "evento": "inicio",
+      "resumen": "Validación de esquema, duplicados, faltantes y tipos."
+    },
+    {
+      "hora": "2026-12-01T03:13:31.895867+00:00",
+      "agente": "Inspector",
+      "evento": "validado",
+      "resumen": "2 recibidas; 2 válidas. Exclusiones en memoria."
+    },
+    {
+      "hora": "2026-12-01T03:13:31.935770+00:00",
+      "agente": "CrewAI",
+      "evento": "inicio",
+      "resumen": "Process.sequential: Inspector → Analista → Asesor; delegación deshabilitada."
+    },
+    {
+      "hora": "2026-12-01T03:13:32.949806+00:00",
+      "agente": "Inspector",
+      "evento": "tool",
+      "resumen": "Auditor de calidad consultado por CrewAI."
+    },
+    {
+      "hora": "2026-12-01T03:13:36.076529+00:00",
+      "agente": "Inspector",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-01T03:13:37.287534+00:00",
+      "agente": "Analista",
+      "evento": "tool",
+      "resumen": "Herramienta estadística consultada por CrewAI."
+    },
+    {
+      "hora": "2026-12-01T03:13:40.571880+00:00",
+      "agente": "Analista",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-01T03:13:41.843583+00:00",
+      "agente": "Asesor",
+      "evento": "completado",
+      "resumen": "Task terminada; salida validada y disponible como contexto."
+    },
+    {
+      "hora": "2026-12-01T03:13:41.850305+00:00",
+      "agente": "Guardrail",
+      "evento": "validado",
+      "resumen": "Salida limitada a acciones de revisión. No se modifica la fuente."
+    }
+  ],
+  "result": {
+    "quality": {
+      "filas_originales": 2,
+      "duplicados_exactos": 0,
+      "filas_incompletas": 0,
+      "filas_invalidas": 0,
+      "filas_validas": 2
+    },
+    "analysis": {
+      "filas_analizadas": 2,
+      "tiempo_promedio": 25.0,
+      "cambio_tiempo_pct": null,
+      "registros_promedio": 105,
+      "errores_promedio": 0.5,
+      "serie": [
+        {
+          "fecha": "2026-09-01",
+          "tiempo_segundos": 0.0
+        },
+        {
+          "fecha": "2026-09-02",
+          "tiempo_segundos": 50.0
+        }
+      ]
+    },
+    "recommendation": "Recolectar observaciones cronológicas comparables antes de evaluar una variación.",
+    "action": "datos_insuficientes",
+    "veto": false,
+    "sha256": "e4ef97e234ad9f33b71e0f4be62572286b26893933e2ba19190d1f5da938bd4a",
+    "limite": "Estadística descriptiva; no implica causalidad. Requiere revisión humana."
+  },
+  "review": null,
+  "elapsed_seconds": 9.958
+}

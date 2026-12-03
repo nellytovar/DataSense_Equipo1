@@ -1,0 +1,29 @@
+test_adjustment_note_required (test_api.ApiTests.test_adjustment_note_required) ... 6ad8b215 | Inspector | inicio | Validación de esquema, duplicados, faltantes y tipos.
+6ad8b215 | Inspector | validado | 12 recibidas; 10 válidas. Exclusiones en memoria.
+6ad8b215 | Analista | inicio | Recibe diagnóstico; calcula sobre la vista válida.
+6ad8b215 | Analista | completado | Media 49.7 s; 10 filas.
+6ad8b215 | Asesor | completado | Recibe diagnóstico y métricas; selecciona una recomendación bajo reglas locales (sin LLM).
+6ad8b215 | Guardrail | validado | Salida limitada a acciones de revisión. No se modifica la fuente.
+ok
+test_approval_and_repeat_blocked (test_api.ApiTests.test_approval_and_repeat_blocked) ... f3b1b527 | Inspector | inicio | Validación de esquema, duplicados, faltantes y tipos.
+f3b1b527 | Inspector | validado | 12 recibidas; 10 válidas. Exclusiones en memoria.
+f3b1b527 | Analista | inicio | Recibe diagnóstico; calcula sobre la vista válida.
+f3b1b527 | Analista | completado | Media 49.7 s; 10 filas.
+f3b1b527 | Asesor | completado | Recibe diagnóstico y métricas; selecciona una recomendación bajo reglas locales (sin LLM).
+f3b1b527 | Guardrail | validado | Salida limitada a acciones de revisión. No se modifica la fuente.
+ok
+test_veto_cannot_approve (test_api.ApiTests.test_veto_cannot_approve) ... 4a6e3c1e | Inspector | inicio | Validación de esquema, duplicados, faltantes y tipos.
+4a6e3c1e | Inspector | validado | 2 recibidas; 0 válidas. Exclusiones en memoria.
+4a6e3c1e | Guardrail | veto | Sin filas válidas: se bloquea el análisis y la aprobación.
+ok
+test_wrong_file (test_api.ApiTests.test_wrong_file) ... ok
+test_demo (test_core.CoreTests.test_demo) ... ok
+test_nonfinite (test_core.CoreTests.test_nonfinite) ... ok
+test_veto (test_core.CoreTests.test_veto) ... ok
+test_wrong_header (test_core.CoreTests.test_wrong_header) ... ok
+test_zero_baseline (test_core.CoreTests.test_zero_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.119s
+
+OK

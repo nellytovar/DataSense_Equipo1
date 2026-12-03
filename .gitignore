@@ -1,0 +1,25 @@
+# Configuracion privada
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Base de datos local
+runtime/
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos del sistema
+.DS_Store
+
+# Archivos temporales de Excel
+~$*.xlsx

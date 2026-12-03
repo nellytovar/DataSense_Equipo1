@@ -1,0 +1,41 @@
+{
+  "id": "f4082405-b4ae-4857-9397-30412fdfd50a",
+  "archivo": "datos_veto.csv",
+  "mode": "crewai",
+  "status": "bloqueado",
+  "events": [
+    {
+      "hora": "2026-11-28T19:49:05.937327+00:00",
+      "agente": "Inspector",
+      "evento": "inicio",
+      "resumen": "Validación de esquema, duplicados, faltantes y tipos."
+    },
+    {
+      "hora": "2026-11-28T19:49:05.939151+00:00",
+      "agente": "Inspector",
+      "evento": "validado",
+      "resumen": "2 recibidas; 0 válidas. Exclusiones en memoria."
+    },
+    {
+      "hora": "2026-11-28T19:49:05.940650+00:00",
+      "agente": "Guardrail",
+      "evento": "veto",
+      "resumen": "Sin filas válidas: se bloquea el análisis y la aprobación."
+    }
+  ],
+  "result": {
+    "quality": {
+      "filas_originales": 2,
+      "duplicados_exactos": 0,
+      "filas_incompletas": 1,
+      "filas_invalidas": 1,
+      "filas_validas": 0
+    },
+    "analysis": null,
+    "recommendation": null,
+    "veto": true,
+    "sha256": "0c291932c9cb504be100d19f2a0470494780231aaeb8d9cd3f36bab4a9673704"
+  },
+  "review": null,
+  "elapsed_seconds": 0.006
+}

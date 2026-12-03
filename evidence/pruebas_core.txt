@@ -1,0 +1,10 @@
+test_demo (test_core.CoreTests.test_demo) ... ok
+test_nonfinite (test_core.CoreTests.test_nonfinite) ... ok
+test_veto (test_core.CoreTests.test_veto) ... ok
+test_wrong_header (test_core.CoreTests.test_wrong_header) ... ok
+test_zero_baseline (test_core.CoreTests.test_zero_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
